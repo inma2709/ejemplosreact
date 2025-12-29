@@ -1,0 +1,38 @@
+/* 🎨 Estilos para BotonConProps */
+
+.boton-props {
+  padding: 15px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 10px;
+  font-weight: bold;
+}
+
+.boton-props--verde {
+  background-color: #4caf50;
+  color: white;
+}
+
+.boton-props--verde:hover {
+  background-color: #45a049;
+}
+
+.boton-props--rojo {
+  background-color: #f44336;
+  color: white;
+}
+
+.boton-props--rojo:hover {
+  background-color: #da190b;
+}
+
+.boton-props--azul {
+  background-color: #2196f3;
+  color: white;
+}
+
+.boton-props--azul:hover {
+  background-color: #1976d2;
+}

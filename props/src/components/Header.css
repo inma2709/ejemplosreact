@@ -1,0 +1,63 @@
+/* 🎨 Estilos simples para Header */
+
+.header {
+  background-color: #f0f8ff;
+  padding: 20px;
+  text-align: center;
+  border: 2px solid #87ceeb;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.header h1 {
+  color: #4169e1;
+  margin: 0;
+}
+
+.header p {
+  color: #666;
+  margin: 10px 0 0 0;
+}
+
+.header--mediano .header__titulo {
+  font-size: 2rem;
+}
+
+.header--mediano .header__subtitulo {
+  font-size: 1.1rem;
+}
+
+.header--grande .header__titulo {
+  font-size: 2.5rem;
+}
+
+.header--grande .header__subtitulo {
+  font-size: 1.3rem;
+}
+
+/* 🎨 Colores */
+.header--azul {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.header--verde {
+  background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+  color: white;
+}
+
+.header--rojo {
+  background: linear-gradient(135deg, #f44336 0%, #d32f2f 100%);
+  color: white;
+}
+
+.header__titulo {
+  margin: 0;
+  font-weight: 700;
+}
+
+.header__subtitulo {
+  margin: 8px 0 0 0;
+  opacity: 0.9;
+  font-weight: 400;
+}

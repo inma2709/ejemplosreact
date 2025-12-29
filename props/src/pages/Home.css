@@ -1,0 +1,131 @@
+/* 🎨 Estilos para la página Home */
+
+.home {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.home__contenido {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.home__titulo {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+}
+
+.home__descripcion {
+  text-align: center;
+  color: #666;
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+
+.home__ejercicios h2 {
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.ejercicio-card {
+  background: #f8f9fa;
+  border-radius: 15px;
+  padding: 30px;
+  margin-bottom: 25px;
+  border-left: 5px solid #007bff;
+  transition: transform 0.3s ease;
+}
+
+.ejercicio-card:hover {
+  transform: translateY(-5px);
+}
+
+.ejercicio-card h3 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+}
+
+.ejercicio-card p {
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.boton-navegacion {
+  display: inline-block;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.boton-navegacion--verde {
+  background-color: #28a745;
+  color: white;
+}
+
+.boton-navegacion--verde:hover {
+  background-color: #218838;
+}
+
+.boton-navegacion--celeste {
+  background-color: #17a2b8;
+  color: white;
+}
+
+.boton-navegacion--celeste:hover {
+  background-color: #138496;
+}
+
+.boton-navegacion--azul {
+  background-color: #007bff;
+  color: white;
+}
+
+.boton-navegacion--azul:hover {
+  background-color: #0056b3;
+}
+
+.boton-navegacion--naranja {
+  background-color: #fd7e14;
+  color: white;
+}
+
+.boton-navegacion--naranja:hover {
+  background-color: #e55a00;
+}
+
+.boton-navegacion--morado {
+  background-color: #6f42c1;
+  color: white;
+}
+
+.boton-navegacion--morado:hover {
+  background-color: #5a2d91;
+}
+
+.home__info {
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 30px;
+  text-align: center;
+}
+
+.home__info p {
+  margin: 0;
+  color: #856404;
+}

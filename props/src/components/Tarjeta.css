@@ -1,0 +1,48 @@
+/* 🎴 Estilos simples para Tarjeta */
+
+.tarjeta {
+  background-color: #fff9c4;
+  border: 2px solid #ffd700;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px;
+  text-align: center;
+}
+
+.tarjeta h3 {
+  color: #ff6b6b;
+  margin-top: 0;
+}
+
+.tarjeta p {
+  color: #666;
+  line-height: 1.5;
+}
+}
+
+.tarjeta__emoji {
+  font-size: 3rem;
+}
+
+.tarjeta__contenido {
+  padding: 25px;
+}
+
+.tarjeta__titulo {
+  margin: 0 0 15px 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.tarjeta__descripcion {
+  margin: 0 0 20px 0;
+  color: #666;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.tarjeta__footer {
+  margin-top: 20px;
+  text-align: center;
+}
